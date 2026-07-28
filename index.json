@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "publisher": "Build TBD",
+  "homepage": "https://buildtbd.com",
+  "repository": "https://github.com/CoryNation/buildtbd-resources",
+  "updated": "2026-07-27",
+  "resources": [
+    {
+      "id": "sensory-gate",
+      "name": "The Sensory Gate",
+      "description": "A better-than-best-practice web design specification for neurodivergent users and users with sensory sensitivities — three-tier conformance (SG-Floor/Target/Plus), 109 parameters, agentic check catalog, standards mapping.",
+      "type": "specification",
+      "version": "0.1.0",
+      "status": "public-draft",
+      "path": "sensory-gate/SENSORY_GATE_SPEC.md",
+      "raw": "https://raw.githubusercontent.com/CoryNation/buildtbd-resources/main/sensory-gate/SENSORY_GATE_SPEC.md",
+      "license": "free-individual-noncommercial; commercial use licensed by Build TBD",
+      "published": "2026-07-27"
+    }
+  ]
+}
